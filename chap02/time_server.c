@@ -132,7 +132,7 @@ int main() {
     char request[1024];
     int bytes_received = recv(socket_client, request, 1024, 0);
     printf("Received %d bytes.\n", bytes_received);
-    //printf("%.*s", bytes_received, request);
+    printf("%.*s", bytes_received, request);
 
 
     printf("Sending response...\n");
